@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="276" viewBox="0 0 760 276" role="img" aria-labelledby="title desc">
+  <title id="title">どの工程から始める？</title>
+  <desc id="desc">メモから構成表を作るなら suji-plan、構成表から本文を書くなら suji-write、原稿の論理を点検するなら suji-review。各工程は単独で使え、複数工程は suji-workflow にまとめて依頼できる。</desc>
+  <rect width="760" height="276" rx="20" fill="#eff5f6"/>
+  <g font-family="Hiragino Sans, Noto Sans CJK JP, sans-serif" fill="#102039">
+    <text x="28" y="48" font-size="29" font-weight="700">どの工程から始める？</text>
+    <g text-anchor="middle" font-size="21">
+      <text x="124" y="91">メモがある</text>
+      <text x="380" y="91">構成表がある</text>
+      <text x="636" y="91">原稿がある</text>
+    </g>
+    <g fill="#fff">
+      <rect x="28" y="104" width="192" height="86" rx="12"/>
+      <rect x="284" y="104" width="192" height="86" rx="12"/>
+      <rect x="540" y="104" width="192" height="86" rx="12"/>
+    </g>
+    <g text-anchor="middle" font-size="23">
+      <text x="124" y="137">構成する</text>
+      <text x="380" y="137">本文を書く</text>
+      <text x="636" y="137">論理を点検する</text>
+    </g>
+    <g text-anchor="middle" font-size="26" font-weight="700" fill="#096451">
+      <text x="124" y="170">suji-plan</text>
+      <text x="380" y="170">suji-write</text>
+      <text x="636" y="170">suji-review</text>
+    </g>
+    <path d="M231 147h39m-8-8 8 8-8 8M487 147h39m-8-8 8 8-8 8" fill="none" stroke="#096451" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="210" width="704" height="44" rx="10" fill="#102039"/>
+    <text x="380" y="239" text-anchor="middle" font-size="22" fill="#fff">複数の工程をまとめて頼むなら <tspan fill="#65ebc2" font-weight="700">suji-workflow</tspan></text>
+  </g>
+</svg>

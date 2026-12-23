@@ -1,0 +1,4 @@
+interface:
+  display_name: "日本語文書の構成設計"
+  short_description: "日本語の実務文書や論文の素材から、主張と根拠を整理して構成表を作る"
+  default_prompt: "$suji-plan を使って、次のメモから報告書の構成表を作ってください。"

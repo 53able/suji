@@ -1,0 +1,4 @@
+interface:
+  display_name: "明快な仕事の文書と論文"
+  short_description: "読者と目的に合わせ、事実と意見を分けて実務文書や論文を簡潔に書く"
+  default_prompt: "$suji-write を使って、次の原稿を根拠と条件を保ちながら明快に推敲してください。"

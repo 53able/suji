@@ -1,0 +1,4 @@
+interface:
+  display_name: "日本語文書の執筆ワークフロー"
+  short_description: "日本語文書の構成・執筆・論理査読をつなぎ、資料から原稿を仕上げる"
+  default_prompt: "$suji-workflow を使って、このメモから報告書の構成を考え、本文を書いて論理を点検してください。"

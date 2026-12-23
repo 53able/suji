@@ -1,4 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#dc2626"/>
-  <text x="32" y="32" dy="0.35em" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="32" font-weight="600" fill="#ffffff">仕</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#102039"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 13h17l9 9v25a4 4 0 0 1-4 4H20a4 4 0 0 1-4-4V17a4 4 0 0 1 4-4Z"
+          stroke="#F6FAFF" stroke-width="3.5"/>
+    <path d="M37 13v10h9M24 28h12m-12 7h12m-12 7h6"
+          stroke="#F6FAFF" stroke-width="3.5"/>
+    <path d="m35 44 6 6 12-14" stroke="#102039" stroke-width="10"/>
+    <path d="m35 44 6 6 12-14" stroke="#56E0B4" stroke-width="4.5"/>
+  </g>
 </svg>

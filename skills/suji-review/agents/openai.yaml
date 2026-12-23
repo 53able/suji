@@ -1,0 +1,4 @@
+interface:
+  display_name: "日本語文書の論理査読"
+  short_description: "日本語の報告書や論文の主張を根拠と照合し、論理の飛躍や前提の欠落を指摘する"
+  default_prompt: "$suji-review を使って、次の原稿の結論が根拠から導けるか点検してください。"
