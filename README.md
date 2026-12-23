@@ -19,12 +19,12 @@ Claude Code と Codex で使える日本語の文章作成スキルです。必�
 Node.js 22.20 以上と npm を用意します。次のコマンドで GitHub からインストールできます。
 
 ```sh
-npx skills add 53able/suji -g
+npx skills add 53able/suji -g -a claude-code codex
 ```
 
 `-g` を付けると、ユーザー単位でインストールされ、どのプロジェクトでも使えます。
 
-選択画面が表示されたら、`suji-` で始まる4つのスキルと、利用するエージェント（Claude Code、Codex、または両方）を選んでください。エージェント内のターミナルでは、実行中のエージェントだけが自動で選ばれることがあります。
+選択画面が表示されたら、`suji-` で始まる4つを選んでください。インストール後、同じユーザー環境の新しいセッションでスキルを呼び出せます。
 
 ## 使い方
 
@@ -50,7 +50,7 @@ $suji-write 次の原稿を論文の結果と考察に分けて推敲してく�
 
 各スキルの `SKILL.md` に共通の指示を、`agents/openai.yaml` に Codex の表示名と入力例を記載しています。
 
-macOS または Linux で [uv](https://docs.astral.sh/uv/) と Node.js・npm を用意し、次のコマンドを実行します。一時プロジェクトに4つのスキルを導入し、Claude Code と Codex の各導入先でファイルを配布元と照合します。初回は npm から CLI を取得します。
+macOS または Linux で [uv](https://docs.astral.sh/uv/) と Node.js・npm を用意し、次のコマンドを実行します。一時的なユーザー環境に4つのスキルをグローバルインストールし、Claude Code と Codex の各導入先でファイルを配布元と照合します。初回は npm から CLI を取得します。
 
 ```sh
 uv run scripts/test_install.py

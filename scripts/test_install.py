@@ -25,7 +25,8 @@ def check_equal(source: Path, target: Path) -> None:
 def main() -> None:
     cache = subprocess.check_output(["npm", "config", "get", "cache"], text=True).strip()
     with TemporaryDirectory() as tmp:
-        project = Path(tmp) / "project"
+        installer_home = Path(tmp)
+        project = installer_home / "project"
         project.mkdir()
         env = dict(
             os.environ,
@@ -38,7 +39,7 @@ def main() -> None:
         subprocess.run(
             [
                 "npx", "--yes", "skills@1.12.2", "add", str(ROOT),
-                "--skill", *SKILLS, "-a", "claude-code", "codex", "-y",
+                "-g", "-a", "claude-code", "codex", "-y",
             ],
             cwd=project,
             env=env,
@@ -47,7 +48,7 @@ def main() -> None:
         for name in SKILLS:
             source = ROOT / "skills" / name
             for agent in (".agents", ".claude"):
-                installed = project / agent / "skills" / name
+                installed = installer_home / agent / "skills" / name
                 for filename in ("SKILL.md", "agents/openai.yaml"):
                     check_equal(source / filename, installed / filename)
     print("Claude Code and Codex install checks passed.")
